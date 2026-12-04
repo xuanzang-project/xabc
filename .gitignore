@@ -1,0 +1,21 @@
+# Compiled objects and libraries
+*.o
+*.a
+*.so
+*.d
+*.gcda
+*.gcno
+
+# Build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Editor and temporary files
+*.swp
+*~
+
+# Compiled executables
+/xabc
+/arch_flags
